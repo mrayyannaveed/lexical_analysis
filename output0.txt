@@ -1,0 +1,24 @@
+Tokens:
+('KEYWORD', 'int')
+('ID', 'x')
+('ASSIGN', '=')
+('NUMBER', 10)
+('OP', '+')
+('NUMBER', 20)
+('END', ';')
+('ID', 'y')
+('ASSIGN', '=')
+('ID', 'x')
+('OP', '*')
+('NUMBER', 5)
+('END', ';')
+('KEYWORD', 'if')
+('ID', 'x')
+('RELOP', '>')
+('NUMBER', 5)
+('KEYWORD', 'return')
+('ID', 'y')
+('END', ';')
+
+Errors:
+No errors
